@@ -76,3 +76,7 @@ IIIT Kottayam
 
 This project was developed for learning
 Data Science and preparing for research internships.
+
+## Student Performance Visualization
+
+![Student Marks](student_marks.png)
